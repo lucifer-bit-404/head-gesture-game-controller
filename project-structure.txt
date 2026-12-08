@@ -1,0 +1,17 @@
+head_gesture_controller/
+ÃÄÄ main.py              <- run this:  python main.py
+ÃÄÄ requirements.txt
+ÃÄÄ README.md
+ÃÄÄ .gitignore
+ÃÄÄ src/                 <- all the logic
+³   ÃÄÄ __init__.py
+³   ÃÄÄ config.py        <- every threshold / key binding / hotkey
+³   ÃÄÄ tracker.py       <- camera thread + MediaPipe + EMA smoothing
+³   ÃÄÄ gestures.py      <- calibration, deadzone re-arm, tilt
+³   ÃÄÄ controller.py    <- key injection (pydirectinput / pynput)
+³   ÀÄÄ hud.py           <- OpenCV overlay
+ÃÄÄ models/              <- face_landmarker.task is downloaded here on first run
+³   ÀÄÄ .gitkeep
+ÀÄÄ tests/
+    ÃÄÄ __init__.py
+    ÀÄÄ test_logic.py    <- camera-free tests
